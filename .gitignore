@@ -1,0 +1,17 @@
+bin/
+obj/
+.DS_Store
+*.user
+*.suo
+*.pfx
+*.p12
+*.cer
+*.pem
+*.key
+*.crt
+*.csr
+.env
+*.log
+appsettings.local.json
+protocol-logs/
+certs/
